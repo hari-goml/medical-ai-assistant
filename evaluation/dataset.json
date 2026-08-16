@@ -1,0 +1,102 @@
+[
+    {
+      "question": "What lifestyle changes are commonly recommended for hypertension?",
+      "expected_sources": ["hypertension.md"],
+      "supported": true
+    },
+    {
+      "question": "What is considered a normal blood pressure reading?",
+      "expected_sources": ["hypertension.md"],
+      "supported": true
+    },
+    {
+      "question": "How does sodium intake affect hypertension?",
+      "expected_sources": ["hypertension.md"],
+      "supported": true
+    },
+    {
+      "question": "What are the common risk factors for developing high blood pressure?",
+      "expected_sources": ["hypertension.md"],
+      "supported": true
+    },
+    {
+      "question": "Why is hypertension often called the silent killer?",
+      "expected_sources": ["hypertension.md"],
+      "supported": true
+    },
+    {
+      "question": "What are general diabetes management recommendations?",
+      "expected_sources": ["diabetes.md"],
+      "supported": true
+    },
+    {
+      "question": "What is the difference between Type 1 and Type 2 diabetes?",
+      "expected_sources": ["diabetes.md"],
+      "supported": true
+    },
+    {
+      "question": "How does exercise help manage blood sugar levels?",
+      "expected_sources": ["diabetes.md"],
+      "supported": true
+    },
+    {
+      "question": "What are the common symptoms of hyperglycemia?",
+      "expected_sources": ["diabetes.md"],
+      "supported": true
+    },
+    {
+      "question": "How can cardiovascular disease be prevented?",
+      "expected_sources": ["cardiovascular_health.md"],
+      "supported": true
+    },
+    {
+      "question": "What is the role of cholesterol in cardiovascular health?",
+      "expected_sources": ["cardiovascular_health.md"],
+      "supported": true
+    },
+    {
+      "question": "What are the warning signs of a heart attack?",
+      "expected_sources": ["cardiovascular_health.md"],
+      "supported": true
+    },
+    {
+      "question": "What are common symptoms associated with dengue fever?",
+      "expected_sources": ["dengue.md"],
+      "supported": true
+    },
+    {
+      "question": "How is the dengue virus transmitted?",
+      "expected_sources": ["dengue.md"],
+      "supported": true
+    },
+    {
+      "question": "What are general infection-prevention measures?",
+      "expected_sources": ["infection_prevention.md"],
+      "supported": true
+    },
+    {
+      "question": "Why is hand hygiene important for preventing infections?",
+      "expected_sources": ["infection_prevention.md"],
+      "supported": true
+    },
+    {
+      "question": "What are healthy dietary habits?",
+      "expected_sources": ["nutrition_guidelines.md"],
+      "supported": true
+    },
+    {
+      "question": "What are macronutrients and why do we need them?",
+      "expected_sources": ["nutrition_guidelines.md"],
+      "supported": true
+    },
+    {
+      "question": "What is the company's policy on employee bonuses?",
+      "expected_sources": [],
+      "supported": false
+    },
+    {
+      "question": "How do I fix a broken car engine?",
+      "expected_sources": [],
+      "supported": false
+    }
+  ]
