@@ -133,7 +133,7 @@ An aggregate metrics endpoint is available at `GET /api/metrics`.
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/YOUR_USERNAME/medical-ai-assistant.git
+git clone https://github.com/hari-goml/medical-ai-assistant.git
 cd medical-ai-assistant
 
 # 2. Create a virtual environment with Python 3.12
